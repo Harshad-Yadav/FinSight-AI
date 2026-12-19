@@ -1,0 +1,13 @@
+fastapi>=0.136.3,<0.137
+uvicorn[standard]>=0.35,<1
+pydantic-settings>=2.10,<3
+python-multipart>=0.0.20,<1
+pandas>=2.3,<4
+numpy>=2.2,<3
+scikit-learn>=1.7,<2
+pdfplumber>=0.11,<1
+PyMuPDF>=1.26,<2
+openai>=2,<3
+pytesseract>=0.3.13,<1
+pytest>=8,<10
+httpx>=0.28,<1

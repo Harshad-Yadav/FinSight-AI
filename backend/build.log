@@ -1,0 +1,227 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24297 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------< com.finsight:finsight-backend >--------------------
+[INFO] Building FinSight AI API 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.pom
+Progress (1): 778 B
+Progress (1): 866 B
+Progress (1): 2.3 kB
+Progress (1): 4.9 kB
+Progress (1): 6.4 kB
+Progress (1): 7.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.pom (7.6 kB at 19 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/49/maven-plugins-49.pom
+Progress (1): 811 B
+Progress (1): 888 B
+Progress (1): 2.5 kB
+Progress (1): 3.2 kB
+Progress (1): 6.0 kB
+Progress (1): 7.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/49/maven-plugins-49.pom (7.2 kB at 53 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/49/maven-parent-49.pom
+Progress (1): 716 B
+Progress (1): 780 B
+Progress (1): 2.0 kB
+Progress (1): 5.9 kB
+Progress (1): 8.7 kB
+Progress (1): 13 kB 
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 26 kB
+Progress (1): 27 kB
+Progress (1): 28 kB
+Progress (1): 33 kB
+Progress (1): 36 kB
+Progress (1): 38 kB
+Progress (1): 40 kB
+Progress (1): 44 kB
+Progress (1): 46 kB
+Progress (1): 50 kB
+Progress (1): 51 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/49/maven-parent-49.pom (51 kB at 411 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/39/apache-39.pom
+Progress (1): 733 B
+Progress (1): 809 B
+Progress (1): 2.2 kB
+Progress (1): 4.1 kB
+Progress (1): 5.3 kB
+Progress (1): 8.9 kB
+Progress (1): 14 kB 
+Progress (1): 17 kB
+Progress (1): 20 kB
+Progress (1): 23 kB
+Progress (1): 25 kB
+Progress (1): 27 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/39/apache-39.pom (27 kB at 301 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom
+Progress (1): 908 B
+Progress (1): 1.0 kB
+Progress (1): 5.2 kB
+Progress (1): 5.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom (5.7 kB at 47 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.jar
+Progress (1): 0.6/35 kB
+Progress (1): 1.9/35 kB
+Progress (1): 3.3/35 kB
+Progress (1): 4.7/35 kB
+Progress (1): 6.0/35 kB
+Progress (1): 7.4/35 kB
+Progress (1): 7.7/35 kB
+Progress (1): 9.1/35 kB
+Progress (1): 10/35 kB 
+Progress (1): 12/35 kB
+Progress (1): 13/35 kB
+Progress (1): 15/35 kB
+Progress (1): 16/35 kB
+Progress (1): 17/35 kB
+Progress (1): 19/35 kB
+Progress (1): 20/35 kB
+Progress (1): 24/35 kB
+Progress (1): 29/35 kB
+Progress (1): 33/35 kB
+Progress (1): 35 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.1/maven-jar-plugin-3.5.1.jar (35 kB at 432 kB/s)
+[INFO] Loaded 24297 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ finsight-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ finsight-backend ---
+[INFO] Loaded 74 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 25 source files with javac [debug parameters release 21] to target\classes
+[INFO] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java: D:\New folder\backend\src\main\java\com\finsight\controller\StatementController.java uses or overrides a deprecated API.
+[INFO] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[3,39] package com.fasterxml.jackson.core.type does not exist
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[4,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[38,19] cannot find symbol
+  symbol:   class ObjectMapper
+  location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[40,69] cannot find symbol
+  symbol:   class ObjectMapper
+  location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/service/DashboardService.java:[67,19] no suitable method found for of(java.lang.String,java.time.LocalDate,java.lang.String,java.time.LocalDate,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>)
+    method java.util.Map.<K,V>of() is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+    method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+      (cannot infer type-variable(s) K,V
+        (actual and formal argument lists differ in length))
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[61,115] cannot find symbol
+  symbol:   class TypeReference
+  location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[69,178] cannot find symbol
+  symbol:   class TypeReference
+  location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[75,280] cannot find symbol
+  symbol:   class TypeReference
+  location: class com.finsight.controller.StatementController
+[INFO] 8 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.208 s
+[INFO] Finished at: 2026-10-30T12:06:35+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project finsight-backend: Compilation failure: Compilation failure: 
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[3,39] package com.fasterxml.jackson.core.type does not exist
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[4,38] package com.fasterxml.jackson.databind does not exist
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[38,19] cannot find symbol
+[ERROR]   symbol:   class ObjectMapper
+[ERROR]   location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[40,69] cannot find symbol
+[ERROR]   symbol:   class ObjectMapper
+[ERROR]   location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/service/DashboardService.java:[67,19] no suitable method found for of(java.lang.String,java.time.LocalDate,java.lang.String,java.time.LocalDate,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.List<java.util.Map<java.lang.String,java.lang.Object>>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>,java.lang.String,java.util.Map<java.lang.String,java.lang.Object>)
+[ERROR]     method java.util.Map.<K,V>of() is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR]     method java.util.Map.<K,V>of(K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V,K,V) is not applicable
+[ERROR]       (cannot infer type-variable(s) K,V
+[ERROR]         (actual and formal argument lists differ in length))
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[61,115] cannot find symbol
+[ERROR]   symbol:   class TypeReference
+[ERROR]   location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[69,178] cannot find symbol
+[ERROR]   symbol:   class TypeReference
+[ERROR]   location: class com.finsight.controller.StatementController
+[ERROR] /D:/New folder/backend/src/main/java/com/finsight/controller/StatementController.java:[75,280] cannot find symbol
+[ERROR]   symbol:   class TypeReference
+[ERROR]   location: class com.finsight.controller.StatementController
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

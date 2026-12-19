@@ -1,0 +1,82 @@
+Date,Description,Debit,Credit,Reference
+2026-01-01,Monthly salary,0,85000,SAL-202601
+2026-01-02,Apartment rent,22000,0,RENT-202601
+2026-01-03,Netflix subscription,649,0,NET-202601
+2026-01-05,BigBasket groceries,4850,0,BB-202601
+2026-01-08,Electricity bill,1850,0,UTIL-202601
+2026-01-12,Metro card recharge,1200,0,MET-202601
+2026-01-15,Restaurant dinner,1850,0,FOOD-202601
+2026-01-20,Internet bill,999,0,NET-202601
+2026-02-01,Monthly salary,0,85000,SAL-202602
+2026-02-02,Apartment rent,22000,0,RENT-202602
+2026-02-03,Netflix subscription,649,0,NET-202602
+2026-02-05,BigBasket groceries,5200,0,BB-202602
+2026-02-08,Electricity bill,2100,0,UTIL-202602
+2026-02-12,Metro card recharge,1200,0,MET-202602
+2026-02-15,Restaurant dinner,2200,0,FOOD-202602
+2026-02-20,Internet bill,999,0,NET-202602
+2026-03-01,Monthly salary,0,85000,SAL-202603
+2026-03-02,Apartment rent,22000,0,RENT-202603
+2026-03-03,Netflix subscription,649,0,NET-202603
+2026-03-05,BigBasket groceries,4950,0,BB-202603
+2026-03-08,Electricity bill,1950,0,UTIL-202603
+2026-03-12,Metro card recharge,1200,0,MET-202603
+2026-03-15,Restaurant dinner,1950,0,FOOD-202603
+2026-03-20,Internet bill,999,0,NET-202603
+2026-04-01,Monthly salary,0,85000,SAL-202604
+2026-04-02,Apartment rent,22000,0,RENT-202604
+2026-04-03,Netflix subscription,649,0,NET-202604
+2026-04-05,BigBasket groceries,5400,0,BB-202604
+2026-04-08,Electricity bill,2250,0,UTIL-202604
+2026-04-12,Metro card recharge,1200,0,MET-202604
+2026-04-15,Restaurant dinner,2350,0,FOOD-202604
+2026-04-20,Internet bill,999,0,NET-202604
+2026-05-01,Monthly salary,0,85000,SAL-202605
+2026-05-02,Apartment rent,22000,0,RENT-202605
+2026-05-03,Netflix subscription,649,0,NET-202605
+2026-05-05,BigBasket groceries,5100,0,BB-202605
+2026-05-08,Electricity bill,2600,0,UTIL-202605
+2026-05-12,Metro card recharge,1200,0,MET-202605
+2026-05-15,Restaurant dinner,2100,0,FOOD-202605
+2026-05-20,Internet bill,999,0,NET-202605
+2026-06-01,Monthly salary,0,85000,SAL-202606
+2026-06-02,Apartment rent,22000,0,RENT-202606
+2026-06-03,Netflix subscription,649,0,NET-202606
+2026-06-05,BigBasket groceries,5600,0,BB-202606
+2026-06-08,Electricity bill,2800,0,UTIL-202606
+2026-06-12,Metro card recharge,1200,0,MET-202606
+2026-06-15,Restaurant dinner,2450,0,FOOD-202606
+2026-06-20,Internet bill,999,0,NET-202606
+2026-07-01,Monthly salary,0,85000,SAL-202607
+2026-07-02,Apartment rent,22000,0,RENT-202607
+2026-07-03,Netflix subscription,649,0,NET-202607
+2026-07-05,BigBasket groceries,5350,0,BB-202607
+2026-07-08,Electricity bill,2400,0,UTIL-202607
+2026-07-12,Metro card recharge,1200,0,MET-202607
+2026-07-15,Restaurant dinner,2050,0,FOOD-202607
+2026-07-20,Internet bill,999,0,NET-202607
+2026-08-01,Monthly salary,0,85000,SAL-202608
+2026-08-02,Apartment rent,22000,0,RENT-202608
+2026-08-03,Netflix subscription,649,0,NET-202608
+2026-08-05,BigBasket groceries,5700,0,BB-202608
+2026-08-08,Electricity bill,2700,0,UTIL-202608
+2026-08-12,Metro card recharge,1200,0,MET-202608
+2026-08-15,Restaurant dinner,2550,0,FOOD-202608
+2026-08-20,Internet bill,999,0,NET-202608
+2026-09-01,Monthly salary,0,85000,SAL-202609
+2026-09-02,Apartment rent,22000,0,RENT-202609
+2026-09-03,Netflix subscription,649,0,NET-202609
+2026-09-05,BigBasket groceries,5500,0,BB-202609
+2026-09-08,Electricity bill,2300,0,UTIL-202609
+2026-09-12,Metro card recharge,1200,0,MET-202609
+2026-09-15,Restaurant dinner,2150,0,FOOD-202609
+2026-09-20,Internet bill,999,0,NET-202609
+2026-10-01,Monthly salary,0,85000,SAL-202610
+2026-10-02,Apartment rent,22000,0,RENT-202610
+2026-10-03,Netflix subscription,649,0,NET-202610
+2026-10-05,BigBasket groceries,5900,0,BB-202610
+2026-10-08,Electricity bill,2450,0,UTIL-202610
+2026-10-12,Metro card recharge,1200,0,MET-202610
+2026-10-15,Restaurant dinner,2300,0,FOOD-202610
+2026-10-17,Electronics purchase,28999,0,SHOP-202610
+2026-10-20,Internet bill,999,0,NET-202610
