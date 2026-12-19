@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinSight AI
 
 FinSight AI is a personal financial intelligence platform. This repository is organized as a modular monorepo: React/Vite is the client, Spring Boot owns financial data and business rules, FastAPI handles document and ML workloads, and PostgreSQL is the system of record.
@@ -39,3 +40,7 @@ See [docs/architecture.md](docs/architecture.md) for service boundaries and data
 ## Security baseline
 
 Never commit `.env` or real credentials. The application must not request or store online banking passwords, PINs, CVVs, or OTPs. All financial records are scoped to a user, and child-to-parent relationships include `user_id` in their foreign keys to prevent cross-user references.
+=======
+# FinSight-AI
+FinSight AI is a full-stack personal finance platform for tracking expenses, managing budgets, savings goals, bills, and subscriptions. It features bank statement imports, financial reports, and an AI assistant. Built with React, Spring Boot, FastAPI, PostgreSQL, and Docker.
+>>>>>>> 970140b62c3ffd6842e639910851b44475b11c0a
